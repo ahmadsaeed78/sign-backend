@@ -1,5 +1,5 @@
 VIDEO_MAP = {
-    "i": "I.mp4",
+    "i": "i.mp4",
     "you": "you.mp4",
     "eat": "eat.mp4",
     "drink": "drink.mp4",
